@@ -1,0 +1,136 @@
+{
+  "name": "Peptide testing laboratory verification directory",
+  "publisher": "Vitality Chems",
+  "url": "https://vitalitychems.com/resources/peptide-testing-lab-directory",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "checked": "2026-11-12",
+  "note": "Directory of how to confirm a certificate of analysis with the issuing laboratory. It does not rate laboratories, and no laboratory endorses the publisher. Research use only.",
+  "fields": [
+    {
+      "name": "id",
+      "description": "Stable identifier for the laboratory in this directory."
+    },
+    {
+      "name": "name",
+      "description": "Laboratory name as it appears on its own website."
+    },
+    {
+      "name": "site",
+      "description": "Laboratory's official website."
+    },
+    {
+      "name": "lookup",
+      "description": "Laboratory's own public verification page; empty when it has none."
+    },
+    {
+      "name": "key",
+      "description": "What to enter in the lookup, exactly as printed on the certificate."
+    },
+    {
+      "name": "howTo",
+      "description": "How to confirm one report at the source."
+    },
+    {
+      "name": "location",
+      "description": "Address printed on the laboratory's own website; empty when not confirmed there."
+    },
+    {
+      "name": "lookupNote",
+      "description": "Caveats found when the lookup was checked."
+    }
+  ],
+  "labs": [
+    {
+      "id": "freedom-diagnostics",
+      "name": "Freedom Diagnostics Testing",
+      "site": "https://freedomdiagnosticstesting.com/",
+      "lookup": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/",
+      "key": "Search Code (first four characters of the client name followed by the accession number), the accession number alone, or the client company name",
+      "howTo": "Enter the Search Code from the top-right table of the certificate with no spaces, open the PDF the lab returns, and compare it field by field with your copy.",
+      "location": "",
+      "lookupNote": ""
+    },
+    {
+      "id": "janoshik",
+      "name": "Janoshik Analytical",
+      "site": "https://janoshik.com/",
+      "lookup": "https://janoshik.com/verification/",
+      "key": "Task number plus the unique verification key printed on the report",
+      "howTo": "Type the task number and the key exactly as printed (the key is case-sensitive) and compare the report the lab returns with your copy.",
+      "location": "",
+      "lookupNote": "The site shows a browser check before loading, so open it in a normal browser rather than a script."
+    },
+    {
+      "id": "vanguard",
+      "name": "Vanguard Laboratory (Verified by Vanguard)",
+      "site": "https://www.verifiedbyvanguard.com/",
+      "lookup": "https://www.verifiedbyvanguard.com/search",
+      "key": "Client or brand name printed on the certificate, plus the report, product or lot",
+      "howTo": "Search the client name shown on the certificate, open the matching report on verifiedbyvanguard.com, and compare product, lot, dates and every result.",
+      "location": "",
+      "lookupNote": "Reports are listed under the client that ordered the test, which may be a manufacturer or wholesaler rather than the store selling the vial."
+    },
+    {
+      "id": "ils",
+      "name": "ILS Laboratories",
+      "site": "https://ils-lab.com/",
+      "lookup": "https://ils-lab.com/verify/",
+      "key": "Access code printed on the certificate (also behind its QR code)",
+      "howTo": "Enter the access code on ils-lab.com/verify, or scan the QR code and check that the page really is on ils-lab.com, then compare client, product, lot, results and date.",
+      "location": "8222 Vickers St, Ste 106, San Diego, CA 92111",
+      "lookupNote": ""
+    },
+    {
+      "id": "kovera",
+      "name": "Kovera Labs",
+      "site": "https://koveralabs.com/",
+      "lookup": "https://koveralabs.com/verification",
+      "key": "Full report ID printed on the certificate, including any suffix",
+      "howTo": "Enter the complete report ID on the lab's verification page and compare the returned record with your copy.",
+      "location": "",
+      "lookupNote": ""
+    },
+    {
+      "id": "chromate",
+      "name": "Chromate",
+      "site": "https://chromate.org/",
+      "lookup": "https://chromate.org/verify",
+      "key": "Job number plus access code",
+      "howTo": "Enter the job number and access code in the Verify portal on chromate.org and compare the returned results with your copy.",
+      "location": "",
+      "lookupNote": ""
+    },
+    {
+      "id": "accumark",
+      "name": "Accumark Labs",
+      "site": "https://accumarklabs.com/",
+      "lookup": "https://accumarklabs.com/verify",
+      "key": "Verification code printed on the certificate (format XXXX-XXXX)",
+      "howTo": "The verification code is printed on the certificate (format XXXX-XXXX), and each COA also has a QR code that opens the same page. Check that the sample name, lot number, results and dates match your copy.",
+      "location": "1045 N Armando St, Ste D, Anaheim, CA 92806",
+      "lookupNote": ""
+    },
+    {
+      "id": "trustpointe",
+      "name": "TrustPointe Analytics",
+      "site": "https://trustpointeanalytics.com/",
+      "lookup": "",
+      "key": "QR code on the certificate, which opens the lab's LIMS record",
+      "howTo": "Scan the QR code and check that the record opens on a TrustPointe domain; if it does not, ask the lab to confirm the report through the contact page on trustpointeanalytics.com.",
+      "location": "1743 142nd Ave, Suite 4, Dorr, MI 49323",
+      "lookupNote": "No public search by report number was found; verification runs through the QR code (\"TrustPointe LIMS & COA Verification\" in the site menu)."
+    },
+    {
+      "id": "mz-biolabs",
+      "name": "MZ Biolabs",
+      "site": "https://www.mzbiolabs.com/",
+      "lookup": "",
+      "key": "\"Proof of authenticity\" QR code on the certificate",
+      "howTo": "Scan the QR code and confirm the certificate opens on mzbiolabs.com (check the spelling of the domain letter by letter); otherwise ask the lab to confirm client, compound, lot and analysis date using the contact details on mzbiolabs.com.",
+      "location": "2102 N Country Club Rd, Suite C, Tucson, AZ 85716",
+      "lookupNote": "No public search page was found on 2026-11-12."
+    }
+  ],
+  "source_url": "https://vitalitychems.com/peptide-testing-labs.json",
+  "retrieved": "2026-11-26"
+}

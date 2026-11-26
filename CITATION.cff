@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Open research-peptide reference and lab-verification dataset"
+authors:
+  - family-names: Keane
+    given-names: Collin
+    affiliation: Vitality Chems
+license: CC-BY-4.0
+repository-code: "https://github.com/vitalitychems-dot/open-peptide-coa-dataset"
+url: "https://vitalitychems.com/testing"
+date-released: 2026-11-26
+keywords:
+  - research peptides
+  - certificate of analysis
+  - laboratory verification
+  - PubChem
+  - research use only

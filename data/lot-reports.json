@@ -1,0 +1,269 @@
+{
+  "name": "Vitality Chems published lot reports",
+  "publisher": "Vitality Chems",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "notice": "Figures are as printed on each laboratory report and apply only to the tested sample of that lot. Research use only; not for human or veterinary use.",
+  "source_url": "https://vitalitychems.com/coa-data.json",
+  "source_page": "https://vitalitychems.com/testing",
+  "retrieved": "2026-11-26",
+  "source_updated": "2026-06-01",
+  "fields": [
+    {
+      "name": "product",
+      "description": "Catalog name of the material the report covers."
+    },
+    {
+      "name": "product_url",
+      "description": "Catalog page for the material."
+    },
+    {
+      "name": "compound_slug",
+      "description": "Stable catalog identifier for the compound."
+    },
+    {
+      "name": "vial_label",
+      "description": "Vial content as labeled in the catalog."
+    },
+    {
+      "name": "lot",
+      "description": "Lot or sample identifier exactly as printed on the report."
+    },
+    {
+      "name": "lot_is_traceable",
+      "description": "False when the report identifies the sample only by a description such as a cap color, which is not a unique batch ID."
+    },
+    {
+      "name": "lot_page",
+      "description": "Per-lot verification page (empty when the lot is not traceable)."
+    },
+    {
+      "name": "laboratory",
+      "description": "Laboratory that issued the report."
+    },
+    {
+      "name": "report_source",
+      "description": "\"supplier-batch\" when our private-label manufacturing partner ordered the test; \"vitality-commissioned\" when Vitality Chems ordered it."
+    },
+    {
+      "name": "issued_to",
+      "description": "Client named on the lab's own record for the report."
+    },
+    {
+      "name": "lab_accession",
+      "description": "Accession number as printed on the report; empty when the report prints none."
+    },
+    {
+      "name": "lab_lookup",
+      "description": "The issuing laboratory's own public report search (general page, not this report)."
+    },
+    {
+      "name": "lab_verify_url",
+      "description": "The issuing laboratory's own verify page for this exact report; empty when the report is not in the lab public lookup (see lab_status)."
+    },
+    {
+      "name": "lab_status",
+      "description": "\"verified at the lab\" when the lab-hosted record was opened and matched; otherwise \"lab confirmation pending\"."
+    },
+    {
+      "name": "reported_on",
+      "description": "Report date printed on the certificate (ISO 8601)."
+    },
+    {
+      "name": "methods",
+      "description": "Analytical methods named on the report."
+    },
+    {
+      "name": "identity_by_mass_spec",
+      "description": "True when the report includes a mass-spectrometry identity result."
+    },
+    {
+      "name": "reported_purity",
+      "description": "Purity as printed for that lot's sample; not a claim about any other material."
+    },
+    {
+      "name": "measured_quantity",
+      "description": "Quantity measured in the tested vial, as printed."
+    },
+    {
+      "name": "endotoxin_reported",
+      "description": "True only when the report prints an endotoxin result."
+    },
+    {
+      "name": "sterility_reported",
+      "description": "True only when the report prints a sterility result."
+    },
+    {
+      "name": "heavy_metals_reported",
+      "description": "True only when the report prints a heavy-metals result."
+    },
+    {
+      "name": "certificate_image",
+      "description": "The published certificate image (empty when our image copy was withdrawn because its client block was blank)."
+    }
+  ],
+  "summary": {
+    "reports": 6,
+    "traceableLots": 3,
+    "compounds": 5,
+    "laboratories": [
+      "Vanguard Laboratory"
+    ],
+    "withMassSpecIdentity": 0,
+    "withEndotoxin": 0,
+    "withSterility": 0,
+    "oldest": "2025-10-16",
+    "newest": "2026-06-01"
+  },
+  "reports": [
+    {
+      "product": "BPC-157",
+      "product_url": "https://vitalitychems.com/product/vial-compounds__bpc-157",
+      "compound_slug": "bpc-157",
+      "vial_label": "10mg",
+      "lot": "BC10051926",
+      "lot_is_traceable": true,
+      "lot_page": "https://vitalitychems.com/verify/bc10051926",
+      "laboratory": "Vanguard Laboratory",
+      "report_source": "supplier-batch",
+      "issued_to": "our private-label manufacturing partner",
+      "lab_accession": "V260521-25 009",
+      "lab_lookup": "https://www.verifiedbyvanguard.com/search",
+      "lab_verify_url": "",
+      "lab_status": "lab confirmation pending",
+      "reported_on": "2026-06-01",
+      "methods": "HPLC-UV/VIS",
+      "identity_by_mass_spec": false,
+      "reported_purity": ">99.80% ± 0.18%",
+      "measured_quantity": "11.21 mg",
+      "endotoxin_reported": false,
+      "sterility_reported": false,
+      "heavy_metals_reported": false,
+      "certificate_image": ""
+    },
+    {
+      "product": "Retatrutide",
+      "product_url": "https://vitalitychems.com/product/vial-compounds__retatrutide",
+      "compound_slug": "retatrutide",
+      "vial_label": "30mg",
+      "lot": "RT3042126",
+      "lot_is_traceable": true,
+      "lot_page": "https://vitalitychems.com/verify/rt3042126",
+      "laboratory": "Vanguard Laboratory",
+      "report_source": "supplier-batch",
+      "issued_to": "our private-label manufacturing partner",
+      "lab_accession": "V260428-15 004",
+      "lab_lookup": "https://www.verifiedbyvanguard.com/search",
+      "lab_verify_url": "",
+      "lab_status": "authenticity confirmed by the lab by email (2026-11-01), copy on request",
+      "reported_on": "2026-05-11",
+      "methods": "HPLC-UV/VIS",
+      "identity_by_mass_spec": false,
+      "reported_purity": ">99.80% ± 0.18%",
+      "measured_quantity": "29.84 mg",
+      "endotoxin_reported": false,
+      "sterility_reported": false,
+      "heavy_metals_reported": false,
+      "certificate_image": ""
+    },
+    {
+      "product": "GHK-Cu",
+      "product_url": "https://vitalitychems.com/product/vial-compounds__ghk-cu",
+      "compound_slug": "ghk-cu",
+      "vial_label": "100mg",
+      "lot": "GHK42126",
+      "lot_is_traceable": true,
+      "lot_page": "https://vitalitychems.com/verify/ghk42126",
+      "laboratory": "Vanguard Laboratory",
+      "report_source": "supplier-batch",
+      "issued_to": "our private-label manufacturing partner",
+      "lab_accession": "V260428-13 008",
+      "lab_lookup": "https://www.verifiedbyvanguard.com/search",
+      "lab_verify_url": "",
+      "lab_status": "lab confirmation pending",
+      "reported_on": "2026-05-08",
+      "methods": "HPLC-UV/VIS",
+      "identity_by_mass_spec": false,
+      "reported_purity": ">99.80% ± 0.18%",
+      "measured_quantity": "98.27 mg",
+      "endotoxin_reported": false,
+      "sterility_reported": false,
+      "heavy_metals_reported": false,
+      "certificate_image": ""
+    },
+    {
+      "product": "BPC/TB Blend",
+      "product_url": "https://vitalitychems.com/product/vial-compounds__bpc-tb-blend",
+      "compound_slug": "bpc-tb-blend",
+      "vial_label": "10mg/10mg",
+      "lot": "Orange Cap",
+      "lot_is_traceable": false,
+      "lot_page": "",
+      "laboratory": "Vanguard Laboratory",
+      "report_source": "supplier-batch",
+      "issued_to": "our private-label manufacturing partner",
+      "lab_accession": "V260212-5 003",
+      "lab_lookup": "https://www.verifiedbyvanguard.com/search",
+      "lab_verify_url": "",
+      "lab_status": "lab confirmation pending",
+      "reported_on": "2026-02-26",
+      "methods": "HPLC-UV/VIS",
+      "identity_by_mass_spec": false,
+      "reported_purity": ">99.80% ± 0.18%",
+      "measured_quantity": "BPC-157 11.26 mg · TB-500 12.10 mg",
+      "endotoxin_reported": false,
+      "sterility_reported": false,
+      "heavy_metals_reported": false,
+      "certificate_image": ""
+    },
+    {
+      "product": "Retatrutide",
+      "product_url": "https://vitalitychems.com/product/vial-compounds__retatrutide",
+      "compound_slug": "retatrutide",
+      "vial_label": "20mg",
+      "lot": "Lime Green Cap",
+      "lot_is_traceable": false,
+      "lot_page": "",
+      "laboratory": "Vanguard Laboratory",
+      "report_source": "supplier-batch",
+      "issued_to": "our private-label manufacturing partner",
+      "lab_accession": "V260212-5 002",
+      "lab_lookup": "https://www.verifiedbyvanguard.com/search",
+      "lab_verify_url": "",
+      "lab_status": "lab confirmation pending",
+      "reported_on": "2026-02-26",
+      "methods": "HPLC-UV/VIS",
+      "identity_by_mass_spec": false,
+      "reported_purity": ">99.80% ± 0.18%",
+      "measured_quantity": "20.12 mg",
+      "endotoxin_reported": false,
+      "sterility_reported": false,
+      "heavy_metals_reported": false,
+      "certificate_image": ""
+    },
+    {
+      "product": "Glow",
+      "product_url": "https://vitalitychems.com/product/vial-compounds__glow",
+      "compound_slug": "glow",
+      "vial_label": "10/10/50mg",
+      "lot": "n/a",
+      "lot_is_traceable": false,
+      "lot_page": "",
+      "laboratory": "Vanguard Laboratory",
+      "report_source": "supplier-batch",
+      "issued_to": "our private-label manufacturing partner (co-branded report)",
+      "lab_accession": "V251003-16 005",
+      "lab_lookup": "https://www.verifiedbyvanguard.com/search",
+      "lab_verify_url": "",
+      "lab_status": "lab confirmation pending",
+      "reported_on": "2025-10-16",
+      "methods": "HPLC-UV/VIS",
+      "identity_by_mass_spec": false,
+      "reported_purity": ">99.50% ± 0.18%",
+      "measured_quantity": "GHK-Cu 56.00 mg · TB-500 10.22 mg · BPC-157 10.80 mg",
+      "endotoxin_reported": false,
+      "sterility_reported": false,
+      "heavy_metals_reported": false,
+      "certificate_image": ""
+    }
+  ]
+}

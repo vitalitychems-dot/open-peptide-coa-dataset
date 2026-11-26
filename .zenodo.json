@@ -1,0 +1,12 @@
+{
+  "title": "Open research-peptide reference and lab-verification dataset",
+  "upload_type": "dataset",
+  "description": "Reference data for analytical work: PubChem-verified peptide identifiers (CID, CAS, formula, molecular weight, sequence), metadata from published lot reports as printed (laboratory, accession, method, purity, quantity, lab-confirmation status), and how independent testing laboratories let you verify a certificate of analysis. Research use only; not for human or veterinary use.",
+  "creators": [{"name": "Keane, Collin", "affiliation": "Vitality Chems"}],
+  "license": "cc-by-4.0",
+  "keywords": ["research peptides", "certificate of analysis", "laboratory verification", "PubChem", "research use only"],
+  "related_identifiers": [
+    {"identifier": "https://vitalitychems.com/testing", "relation": "isDocumentedBy"},
+    {"identifier": "https://vitalitychems.com/resources/peptide-testing-lab-directory", "relation": "isDocumentedBy"}
+  ]
+}
