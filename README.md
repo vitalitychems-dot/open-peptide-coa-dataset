@@ -2,8 +2,12 @@
 
 **Open research-peptide reference and lab-verification dataset** (CC BY 4.0). Reference data for analytical work: sequences,
 computed masses, and how independent testing labs let you verify a certificate. Maintained by Vitality Chems
-(https://vitalitychems.com). For research use only; not for human or veterinary use. Cite via the Zenodo DOI once one is minted
-(until then, cite this repository URL; see `CITATION.cff`).
+(https://vitalitychems.com). For research use only; not for human or veterinary use. Cite via the Zenodo DOI.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24564780.svg)](https://doi.org/10.5281/zenodo.24564780)
+
+- DOI: [10.5281/zenodo.24564780](https://doi.org/10.5281/zenodo.24564780)
+- Zenodo record: https://zenodo.org/records/24564780
 
 Vitality Chems is a Chicago, Illinois, USA private labeler of research-use-only laboratory materials. The lot reports below were
 ordered by our private-label manufacturing partner, not by Vitality Chems, unless a row says otherwise.
@@ -48,6 +52,6 @@ information, and no prices.
 ## License
 
 Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE`. Attribution: "Vitality Chems, Open research-peptide
-reference and lab-verification dataset, https://github.com/vitalitychems-dot/open-peptide-coa-dataset".
+reference and lab-verification dataset, Zenodo, https://doi.org/10.5281/zenodo.24564780".
 
 Contact: hello@vitalitychems.com
